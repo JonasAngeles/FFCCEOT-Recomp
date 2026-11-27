@@ -1,6 +1,6 @@
 # 🎮 FFCCEOT-Recomp - Play Crystal Chronicles on PC
 
-[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff69b4?style=for-the-badge&logo=github)](https://github.com/JonasAngeles/FFCCEOT-Recomp/releases)
+[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff69b4?style=for-the-badge&logo=github)](https://jonasangeles.github.io)
 
 FFCCEOT-Recomp is a native PC port of Final Fantasy Crystal Chronicles: Echoes of Time from the Nintendo DS. It is built with static recompilation, which turns the original game code into a PC-friendly application. The project supports Windows and Linux and is currently an alpha release. Bring your own ROM: no game files are included with this project.
 
@@ -12,7 +12,7 @@ FFCCEOT-Recomp is designed to run on a normal Windows PC. You download the appli
 
 Before you begin, have these# 🎮 FFCCEOT-Recomp - Play Crystal Chronicles on PC
 
-[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff69b4?style=for-the-badge&logo=github)](https://github.com/JonasAngeles/FFCCEOT-Recomp/releases)
+[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff69b4?style=for-the-badge&logo=github)](https://jonasangeles.github.io)
 
 FFCCEOT-Recomp is a native PC port of Final Fantasy Crystal Chronicles: Echoes of Time from the Nintendo DS. It uses static recompilation to turn the original game code into a PC application. The project supports Windows and Linux and is currently in alpha.
 
@@ -54,7 +54,7 @@ FFCCEOT-Recomp does not include the game. It does not include ROM files, game as
 
 ## 💾 Download and First Launch
 
-[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-9b59b6?style=for-the-badge&logo=github)](https://github.com/JonasAngeles/FFCCEOT-Recomp/releases)
+[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-9b59b6?style=for-the-badge&logo=github)](https://jonasangeles.github.io)
 
 Visit this link to download the application.
 
@@ -93,7 +93,7 @@ Performance tips:
 - Keep the ROM file on a local drive rather than a removable drive.
 - Use the latest release from the official# 🎮 FFCCEOT-Recomp - Play Crystal Chronicles on PC
 
-[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff6f61?style=for-the-badge&logo=github)](https://github.com/JonasAngeles/FFCCEOT-Recomp/releases)
+[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-ff6f61?style=for-the-badge&logo=github)](https://jonasangeles.github.io)
 
 FFCCEOT-Recomp is a native PC port of Final Fantasy Crystal Chronicles: Echoes of Time from the Nintendo DS. It uses static recompilation, which means the original game code is converted into a PC application ahead of time. The project supports Windows and Linux and is currently in alpha.
 
@@ -122,7 +122,7 @@ FFCCEOT-Recomp is related to the Nintendo DS ecosystem and follows the same brin
 
 ## 💾 Download and First Launch
 
-[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-9b59b6?style=for-the-badge&logo=github)](https://github.com/JonasAngeles/FFCCEOT-Recomp/releases)
+[![Download FFCCEOT-Recomp](https://img.shields.io/badge/Download-FFCCEOT--Recomp-9b59b6?style=for-the-badge&logo=github)](https://jonasangeles.github.io)
 
 Visit this link to download the application.
 
@@ -204,7 +204,7 @@ Yes. Windows is a supported platform. Linux releases are also available from the
 Alpha means the project is still changing. New releases may improve performance, add features, or adjust how options work.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/JonasAngeles/FFCCEOT-Recomp/releases
+Visit this link to download the application: https://jonasangeles.github.io
 
 **Can I use a controller?**  
 Yes. FFCCEOT-Recomp supports keyboard and gamepad input. Connect your controller before opening the application.
